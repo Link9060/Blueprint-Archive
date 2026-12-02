@@ -57,3 +57,6 @@ test("Cinema layer CSS blocks are balanced and respect reduced motion",()=>{
  assert.match(css,/@media\(prefers-reduced-motion:reduce\)/);
  assert.match(css,/@media\(hover:none\),\(pointer:coarse\)/);
 });
+
+
+test("Robotics interactive demo is linked from the hero and project card",()=>{const links=html.match(/href="https:\/\/link9060\.github\.io\/Blueprint\/\?preview=1&amp;team=1810"/g)||[];assert.ok(links.length>=3);assert.match(html,/OPEN LIVE WORKSPACE DEMO/);assert.match(html,/No sign-in required/);});
